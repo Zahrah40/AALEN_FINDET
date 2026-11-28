@@ -1,0 +1,1 @@
+//Displays information about the local lost-property office (Fundbüro).

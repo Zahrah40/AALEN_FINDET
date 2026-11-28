@@ -1,0 +1,1 @@
+//Handles ownership verification before an item is handed over.
