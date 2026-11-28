@@ -31,3 +31,6 @@ Thumbs.db
 .idea/
 .vscode/*
 !.vscode/extensions.json
+
+# Phase planning notes
+PHASE_1_VISUAL_DIRECTION_AND_UI_STATES.md

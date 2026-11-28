@@ -1,6 +1,6 @@
 # AalenFindet Frontend Plan
 
-This plan covers the frontend work: a German-first interface for finding, reporting, verifying, and arranging the return of items around Aalen. Build the screens with static/mock data first, then connect them to the backend once the shared API and item contracts are agreed.
+This plan covers the frontend work: an English-first, bilingual interface for finding, reporting, verifying, and arranging the return of items around Aalen. German must be available throughout the interface. Build the screens with static/mock data first, then connect them to the backend once the shared API and item contracts are agreed.
 
 ## Working boundaries
 
@@ -8,20 +8,21 @@ This plan covers the frontend work: a German-first interface for finding, report
 - Coordinate changes to `src/types/item.ts`, API response shapes, and `package.json` with the backend teammate before editing them.
 - Keep public item details separate from private verification answers. The frontend should never receive or store expected answers.
 - Use the existing Aalen coordinates and hotspot names from `PLAN.md`.
+- Use English as the initial/default language and support German throughout. Centralize UI copy in translation dictionaries (or an equivalent localization layer), provide a visible language switch, and use locale-aware date formatting.
 - Work on a separate frontend branch and merge through `master` after coordinating with the teammate.
 
 ## Phase 1: Agree on the contract and setup
 
 1. Ask the backend teammate to confirm the shared item fields and API response shapes before either side depends on them.
 2. Confirm the project setup: Next.js App Router, TypeScript, Tailwind CSS, Lucide, Leaflet, and `react-leaflet`. Coordinate dependency installation and `package.json` ownership so both people do not change it at once.
-3. Pick the visual direction: friendly civic service, clear German labels, high contrast, and a calm palette that works on a map-heavy screen.
+3. Pick the visual direction: friendly civic service, clear English and German labels, high contrast, and a calm palette that works on a map-heavy screen.
 4. Define the small set of UI states needed for the demo: loading, no results, API error, mock/demo mode, selected item, verification locked, and unlocked.
 
-**Deliverable:** agreed data/API contract and a runnable base app from the teammate handling setup.
+**Deliverable:** agreed data/API contract, bilingual content approach, and a runnable base app from the teammate handling setup.
 
 ## Phase 2: Build the main page shell
 
-1. In `src/app/page.tsx`, lay out the header, AalenFindet identity, search entry point, report buttons, and main map/results workspace.
+1. In `src/app/page.tsx`, lay out the header, AalenFindet identity, language switch, search entry point, report buttons, and main map/results workspace.
 2. In `src/app/globals.css`, establish typography, colors, spacing, buttons, cards, dialogs, and responsive breakpoints.
 3. Create a small temporary set of mock items in a frontend-only module or inline fixture. Match the agreed item type and keep all verification secrets out of it.
 4. Make the desktop layout useful with map and results visible together. On mobile, provide a clear list/map toggle or a stacked layout.
@@ -96,7 +97,7 @@ This plan covers the frontend work: a German-first interface for finding, report
 
 ## Definition of done for the frontend
 
-- A user can browse reports, search/filter, select a map marker, and open a report flow.
+- A user can switch between English and German and browse reports, search/filter, select a map marker, and open a report flow in either language.
 - The lost/found form supports photo preview, approximate location, and a review step.
 - Candidate matches are presented as guidance; ownership remains gated until server confirmation.
 - A failed verification keeps the image blurred and chat locked; a successful verification unlocks both.
