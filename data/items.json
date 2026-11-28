@@ -1,0 +1,13 @@
+[
+  {
+    "id": "item-001",
+    "type": "lost",
+    "title": "Black Samsung phone",
+    "description": "Black Samsung phone with a cracked screen",
+    "category": "Electronics",
+    "location": "Aalen University",
+    "date": "2026-11-27",
+    "imageUrl": null,
+    "status": "active"
+  }
+]

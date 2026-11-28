@@ -1,5 +1,12 @@
 {
   "compilerOptions": {
+    "ignoreDeprecations": "6.0",
+    "target": "es2025",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
     "target": "ES2017",
     "lib": ["dom", "dom.iterable", "esnext"],
     "allowJs": true,
@@ -11,7 +18,7 @@
     "moduleResolution": "bundler",
     "resolveJsonModule": true,
     "isolatedModules": true,
-    "jsx": "preserve",
+    "jsx": "react-jsx",
     "incremental": true,
     "types": ["node"],
     "plugins": [{ "name": "next" }],
