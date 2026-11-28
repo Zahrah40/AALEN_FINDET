@@ -1,9 +1,12 @@
 {
-  "name": "codex",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {},
+  "name": "aalen-findet",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
   "dependencies": {
     "next": "^16.4.6",
     "openai": "^7.65.0",
